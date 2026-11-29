@@ -81,16 +81,6 @@ What drives me: turning a model that *sometimes works* into one people can actua
 
 Arabic (native) · French (C1) · English (B2) · German (A1) · Spanish (A1)
 
----
-
-## 📈 GitHub stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=malekghanmi&show_icons=true&hide_border=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malekghanmi&layout=compact&hide_border=true)
-
-</div>
 
 ---
 
